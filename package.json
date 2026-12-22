@@ -1,0 +1,10 @@
+{
+  "name": "dot-qq-bridge",
+  "version": "0.3.0-beta.1",
+  "license": "SEE LICENSE IN LICENSE",
+  "exports": "./index.mjs",
+  "private": true,
+  "type": "module",
+  "engines": { "node": ">=24" },
+  "scripts": { "sites:demo": "node examples/sites-adapter.mjs", "demo": "node demo.mjs", "simulate": "node simulate.mjs", "test": "node --test" }
+}

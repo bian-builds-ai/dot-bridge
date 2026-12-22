@@ -1,0 +1,31 @@
+import {BurstQueue} from '../src/burst-queue.mjs'
+import test from 'node:test'
+import assert from 'node:assert/strict'
+const m=at=>({at,source:String(at),text:String(at),account:'a',peer:'b',adapter:'onebot11'})
+test('single flight through a burst and a second queued batch',()=>{
+ const q=new BurstQueue()
+ q.push(m(0))
+ assert.equal(q.take(1999),null)
+ q.push(m(2000))
+ const a=q.take(2200)
+ assert.equal(a.text,'0\n2000')
+ q.push(m(2300))
+ q.push(m(3000))
+ assert.equal(q.take(7000),null)
+ assert.throws(()=>q.confirm({...a}),/unmatched/)
+ assert.equal(q.take(8000),null)
+ q.confirm(a)
+ const b=q.take(8001)
+ assert.equal(b.text,'2300\n3000')
+ q.confirm(b)
+ assert.equal(q.take(9000),null)
+})
+test('zero window still serializes unmerged events',()=>{
+ const q=new BurstQueue(0)
+ q.push(m(0))
+ const a=q.take(0)
+ q.push(m(2000))
+ assert.equal(q.take(2000),null)
+ q.confirm(a)
+ assert.equal(q.take(23000).text,'2000')
+})
