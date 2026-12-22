@@ -1,0 +1,15 @@
+{
+  "owner":"owner-demo",
+  "client":"personal-demo",
+  "route":"route-demo",
+  "adapter":"slack-dm-fixture",
+  "account":"team-demo",
+  "peer":"user-demo",
+  "issuer":"https://issuer.invalid/local",
+  "audience":"https://bridge.invalid/mcp",
+  "callback":"https://receiver.invalid/events",
+  "eventTtlMs":240000,
+  "reviewTtlMs":900000,
+  "retentionMs":604800000,
+  "capacity":10000
+}

@@ -1,0 +1,8 @@
+{
+  "maxBatch": 2,
+  "maxWaitMs": 150,
+  "capacity": 8,
+  "latencyMs": 50,
+  "reply": "已收到这一组模拟消息。",
+  "fault": "lost-submit"
+}

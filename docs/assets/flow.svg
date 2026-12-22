@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 414" width="1000" height="414" role="img" aria-labelledby="title desc">
+  <title id="title">Local simulation flow</title>
+  <desc id="desc">Messages pass through filtering, a memory queue and a simulated responder. Delivery to a mock inbox requires a receipt. A lost submit response causes a lookup, while a lost receipt halts delivery.</desc>
+  <defs>
+    <marker id="arrow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0 0L8 4 0 8Z" fill="#526d88"/></marker>
+  </defs>
+  <rect width="1000" height="414" rx="20" fill="#eff4fb"/>
+  <g stroke="#526d88" stroke-width="3" marker-end="url(#arrow)" fill="none">
+    <path d="M292 91H364"/><path d="M630 91H702"/><path d="M838 144V211"/>
+    <path d="M708 271H636"/><path d="M370 271H298"/>
+  </g>
+  <g fill="#fff" stroke="#cfdeed" stroke-width="2">
+    <rect x="32" y="38" width="260" height="106" rx="15"/>
+    <rect x="370" y="38" width="260" height="106" rx="15"/>
+    <rect x="708" y="38" width="260" height="106" rx="15"/>
+    <rect x="708" y="218" width="260" height="106" rx="15" fill="#ebeaff" stroke="#c4bff5"/>
+    <rect x="370" y="218" width="260" height="106" rx="15"/>
+    <rect x="32" y="218" width="260" height="106" rx="15" fill="#d5f7ee" stroke="#97decd"/>
+  </g>
+  <g text-anchor="middle" font-family="Segoe UI,Arial,sans-serif">
+    <g fill="#142e49" font-size="23" font-weight="700">
+      <text x="162" y="85">01 · Input</text><text x="500" y="85">02 · Filter</text><text x="838" y="85">03 · Queue</text>
+      <text x="838" y="265">04 · Responder</text><text x="500" y="265">05 · Inbox</text><text x="162" y="265">06 · Confirm</text>
+    </g>
+    <g fill="#425a74" font-size="19">
+      <text x="162" y="116">CLI or module</text><text x="500" y="116">Text + sender + ID</text><text x="838" y="116">SQLite in memory</text>
+      <text x="838" y="296">Fixed or custom reply</text><text x="500" y="296">One simulated peer</text><text x="162" y="296">Verify and clean up</text>
+    </g>
+    <text x="500" y="189" font-size="19" font-weight="600" fill="#514595">Lost submit response? Query the same ID.</text>
+    <text x="500" y="380" font-size="21" font-weight="600" fill="#8c421f">Lost delivery receipt? Stop for review. No automatic resend.</text>
+  </g>
+</svg>

@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<job id="DotBridge"><script language="VBScript"><![CDATA[
+Option Explicit
+Dim fs, shell, cmd, args, result, verify
+Set fs = CreateObject("Scripting.FileSystemObject")
+Set shell = CreateObject("WScript.Shell")
+shell.CurrentDirectory = fs.GetParentFolderName(WScript.ScriptFullName)
+verify = False
+If WScript.Arguments.Count = 1 Then verify = (WScript.Arguments(0) = "--check")
+args = "--root --quiet"
+If verify Then args = "--check"
+cmd = Chr(34) & fs.BuildPath(fs.GetSpecialFolder(1), "cmd.exe") & Chr(34)
+On Error Resume Next
+result = shell.Run(cmd & " /d /c .\start.cmd " & args, 0, True)
+If Err.Number <> 0 Or result <> 0 Then
+  If Not verify Then MsgBox "启动未完成。请先检查是否已有控制中心窗口。如果没有，请双击解压目录中的 CMD 启动器查看提示。不要删除设备文件。", 48, "Dot Bridge"
+  WScript.Quit 1
+End If
+WScript.Quit 0
+]]></script></job>

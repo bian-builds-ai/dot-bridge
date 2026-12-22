@@ -1,0 +1,17 @@
+title|Dot Bridge C17 （C14 协议）
+demo|正在模拟私聊收发，不连接外部服务。
+prepare|正在检查本机环境和构建文件，请稍候。
+ready|离线检查通过。
+guide|正在打开部署指南。若浏览器未打开，请双击 sites 文件夹中的 guide.html。
+panel|已找到本机设备配置，正在打开面板。请保留此窗口。
+missing|未在系统或用户 PATH 中找到 Node.js。
+outdated|当前 Node.js 版本过低。
+install|请从 https://nodejs.org/ 手动安装 Node.js 24 或更高版本，并启用添加到 PATH。
+install|安装后请关闭旧终端，重新双击 start.cmd。若仍失败，请在新终端运行 node -v 查看版本。
+install|也可直接打开 sites 文件夹的 guide.html，点「开始设置」后请 Codex 帮忙检查。
+broken|无法运行 Node.js 或确认版本。请在新终端运行 node -v，确认 Node.js 24 或更高版本可用。
+profile|无法定位 Windows 用户数据目录。请使用正常登录的 Windows 账户重试。
+pending|有待核对的消息，但未找到设备配置。请保留记录，先核对私有站点和 Dot，不要重发。
+panelFailed|面板启动失败。请检查端口 48613 和当前 Windows 用户，保留原设备配置。
+failed|离线检查或打开指南失败。请确认已完整解压到可写目录，并查看上方错误。
+close|按任意键关闭此窗口。

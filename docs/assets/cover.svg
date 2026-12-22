@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 244" width="1100" height="244" role="img" aria-labelledby="title desc">
+  <title id="title">Dot-QQ Bridge</title>
+  <desc id="desc">Two chat messages travel along separate tracks and merge into a single checked reply.</desc>
+  <defs>
+    <linearGradient id="bg" x2="1" y2=".4">
+      <stop stop-color="#101831"/><stop offset="1" stop-color="#173452"/>
+    </linearGradient>
+    <pattern id="dots" width="22" height="22" patternUnits="userSpaceOnUse">
+      <circle cx="11" cy="11" r="1.2" fill="#98c4ff" opacity=".24"/>
+    </pattern>
+    <linearGradient id="track">
+      <stop stop-color="#a9a6ff"/><stop offset="1" stop-color="#51ebd5"/>
+    </linearGradient>
+  </defs>
+  <rect width="1100" height="244" rx="20" fill="url(#bg)"/>
+  <rect x="528" width="560" height="244" fill="url(#dots)"/>
+  <g font-family="Segoe UI,Arial,sans-serif">
+    <circle cx="60" cy="55" r="6" fill="#5cf2cf"/>
+    <text x="78" y="60" fill="#7cebd9" font-size="15" font-weight="700" letter-spacing="3">OFFLINE SIMULATOR</text>
+    <text x="50" y="139" fill="#f3f8ff" font-size="68" font-weight="700" letter-spacing="-2">Dot-QQ Bridge</text>
+    <text x="54" y="191" fill="#bfcee7" font-size="23">Queue · Merge · Deliver · Verify</text>
+  </g>
+  <g stroke="url(#track)" stroke-width="5" fill="none" stroke-linecap="round">
+    <path d="M610 66H718C774 66 769 122 827 122H957"/>
+    <path d="M610 178H718C774 178 769 122 827 122H957"/>
+  </g>
+  <g fill="#302e63" stroke="#bfbaff" stroke-width="3">
+    <path d="M601 36h71q14 0 14 14v30q0 14-14 14h-46l-20 15V94h-5q-14 0-14-14V50q0-14 14-14Z"/>
+    <path d="M601 149h71q14 0 14 14v30q0 14-14 14h-46l-20 15v-15h-5q-14 0-14-14v-30q0-14 14-14Z"/>
+  </g>
+  <path d="M610 58h53m-53 15h31m-31 98h53m-53 15h40" stroke="#dedaff" stroke-width="5" stroke-linecap="round"/>
+  <circle cx="834" cy="122" r="15" fill="#122541" stroke="#76e5e0" stroke-width="4"/>
+  <circle cx="834" cy="122" r="5" fill="#76e5e0"/>
+  <circle cx="981" cy="122" r="71" fill="#6cebd8" opacity=".08"/>
+  <rect x="934" y="75" width="94" height="94" rx="29" fill="#67efcf" transform="rotate(8 981 122)"/>
+  <path d="m958 122 16 16 31-34" fill="none" stroke="#10384b" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
